@@ -1,0 +1,1 @@
+Computer Vision allows machines to interpret and make decisions based on visual data like images and videos.
